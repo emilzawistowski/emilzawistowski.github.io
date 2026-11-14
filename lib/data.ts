@@ -593,13 +593,23 @@ export type NewsItem = {
 export const news: NewsItem[] = [
   {
     date: '11.11.2026',
-    title: 'Volunteering at Danish Sound Day',
-    body: 'Volunteering at Danish Sound Day, organised by the Danish Sound Cluster.',
+    title: 'Volunteered at Danish Sound Day',
+    body: 'Volunteered at Danish Sound Day, organised by the Danish Sound Cluster.',
   },
   {
     date: '03.11.2026',
     title: 'Presented MSc Thesis Poster at NAD 2026 Annual Meeting',
     body: 'Presented a poster on the MSc thesis research on auditory distance perception at the Neuroscience Academy Denmark (NAD) 2026 Annual Meeting.',
+  },
+  {
+    date: '02.11.2026',
+    title: 'Joined Demant as Student Assistant',
+    body: 'Started as a Student Assistant at Demant’s headquarters in Smørum.',
+  },
+  {
+    date: '01.11.2026',
+    title: 'Joined DTU Health Tech as Student Research Assistant',
+    body: 'Started as a Student Research Assistant on the WeHear project in Jens Hjortkjær’s group at DTU Health Tech.',
   },
   {
     date: '17.09.2026 – 20.09.2026',
@@ -608,8 +618,8 @@ export const news: NewsItem[] = [
   },
   {
     date: '15.09.2026 – 18.09.2026',
-    title: 'Volunteering at ICDVRAT 2026',
-    body: 'Volunteering at the 16th International Conference on Disability, Virtual Reality & Associated Technologies, hosted at Aalborg University.',
+    title: 'Volunteered at ICDVRAT 2026',
+    body: 'Volunteered at the 16th International Conference on Disability, Virtual Reality & Associated Technologies, hosted at Aalborg University.',
   },
   {
     date: '07.09.2026',
@@ -634,8 +644,8 @@ export const news: NewsItem[] = [
   {
     date: '28.07.2026',
     title:
-      'Presenting at ICAD 2026 – The 31st International Conference on Auditory Display, 28–31.07',
-    body: 'Presenting during poster session at Escola Superior de Música de Catalunya (ESMUC) located at L’Auditori building in Barcelona.',
+      'Presented at ICAD 2026 – The 31st International Conference on Auditory Display, 28–31.07',
+    body: 'Presented during the poster session at Escola Superior de Música de Catalunya (ESMUC) located at L’Auditori building in Barcelona.',
   },
   {
     date: '06.07.2026',
@@ -650,13 +660,13 @@ export const news: NewsItem[] = [
   {
     date: '25.06.2026',
     title:
-      'Presenting at Virtual Conference on Computational Audiology (VCCA 2026)',
-    body: 'Presenting virtually during poster session.',
+      'Presented at Virtual Conference on Computational Audiology (VCCA 2026)',
+    body: 'Presented virtually during the poster session.',
   },
   {
     date: '25.06.2026',
-    title: 'Presenting at New Interfaces for Musical Expression 2026',
-    body: 'Presenting during poster session at Loughborough University London.',
+    title: 'Presented at New Interfaces for Musical Expression 2026',
+    body: 'Presented during the poster session at Loughborough University London.',
   },
   {
     date: '28.05.2026 – 30.05.2026',
