@@ -592,6 +592,11 @@ export type NewsItem = {
 
 export const news: NewsItem[] = [
   {
+    date: '10.2026 – 12.2026',
+    title: 'Participated in MIREX 2026 and ICASSP 2027 Grand Challenges',
+    body: 'Took part in the MIREX 2026 evaluation and in ICASSP 2027 Signal Processing Grand Challenges.',
+  },
+  {
     date: '11.11.2026',
     title: 'Volunteered at Danish Sound Day',
     body: 'Volunteered at Danish Sound Day, organised by the Danish Sound Cluster.',
