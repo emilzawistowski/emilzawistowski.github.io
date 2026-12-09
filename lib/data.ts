@@ -749,44 +749,44 @@ export const biography = {
     'Within this broad frame, I am particularly interested in **auditory object individuation** and the closely related **binding problem**: how features such as pitch, timbre, and location, processed along largely distinct pathways in auditory processing, come to be represented as belonging to the same object, and how such objects are subsequently maintained as bound units in **working memory**. One concrete example is **auditory subitizing**, the rapid individuation of a small number of sound objects, which I have studied in relation to numerosity estimation more broadly. Beyond this stimulus-driven, feature-level side of the process, I am equally interested in the role of selection: how **attention**, guided by both goals and bottom-up **auditory salience**, determines which objects and streams are tracked, and how schema-based knowledge drawn from **long-term memory** biases scene organisation towards familiar sources and patterns. I am also drawn to **predictive-processing** accounts of hearing, including the ongoing debate over whether neural markers such as the **mismatch negativity** reflect genuine prediction-error signalling or can be explained by simpler mechanisms of stimulus-specific adaptation.',
   education: [
     {
-      year: '2026–Present',
+      year: 'Sep 2026 – Present',
       text: 'MSc, Engineering Acoustics — Technical University of Denmark',
     },
     {
-      year: '2024–2026',
+      year: 'Sep 2024 – Aug 2026',
       text: 'MSc, Sound and Music Computing — Aalborg University',
     },
     {
-      year: '2021–2024',
+      year: 'Oct 2021 – Jul 2024',
       text: 'BA, Cognitive Science — University of Warsaw',
     },
     {
-      year: '2021–2023',
+      year: 'Jun 2021 – Jan 2023',
       text: 'Vocational Diploma, Sound Engineering — Academy of Audio Engineering, Warsaw',
     },
   ],
   appointments: [
     {
-      year: '2026–Present',
+      year: 'Nov 2026 – Present',
       text: 'Student Research Assistant — DTU Health Tech',
     },
     {
-      year: '2026–Present',
+      year: 'Nov 2026 – Present',
       text: 'Student Assistant — Demant',
     },
     {
-      year: '2024–2025',
+      year: 'Oct 2024 – Jan 2025',
       text: 'Student Research Project Partner — HARMAN International',
     },
     {
-      year: '2023–Present',
+      year: 'Oct 2023 – Present',
       text: 'Freelance & Volunteer Sound Engineer — Copenhagen & Warsaw',
     },
     {
-      year: '2023–2024',
+      year: 'Mar 2023 – Jul 2024',
       text: 'Co-Founder & Vice President — Research Circle of Cognitive Psychology of Music, Warsaw',
     },
-    { year: '2022–Present', text: 'Independent Radio Host — Radio Kapitał' },
+    { year: '2022 – Present', text: 'Independent Radio Host — Radio Kapitał' },
   ],
 }
 
