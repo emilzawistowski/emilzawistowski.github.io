@@ -791,7 +791,7 @@ export const biography = {
 }
 
 export const contact = {
-  email: 'zemilpl@gmail.com',
+  email: 'emiza@dtu.dk',
   links: [
     {
       label: 'Google Scholar',
